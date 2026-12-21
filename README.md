@@ -1,6 +1,6 @@
 # Ny Harena Ravelomanantsoa
 
-**Full-Stack & Systems Engineer** · TypeScript · Python · Rust · PostgreSQL · Linux
+**Full-Stack & Systems Engineer** · TypeScript · Python · Rust · PostgreSQL · Linux<br>
 English & French (native Malagasy) · [Portfolio](https://nyharena25.github.io/) · [rnyharena25@gmail.com](mailto:rnyharena25@gmail.com)
 
 I build software where correctness matters: business rules enforced in the database, artifacts pinned and signed in CI, and checks that are deterministic rather than guessed.
@@ -24,10 +24,10 @@ I build software where correctness matters: business rules enforced in the datab
 
 ## Stack
 
-**Languages:** TypeScript, Python, Rust, SQL / PL/pgSQL, Bash, QML
-**Web & mobile:** React, Next.js, React Native (Expo), Astro, Vite, Tailwind
-**Backend & data:** PostgreSQL (PostGIS, RLS), Supabase, FastAPI, Node.js, Redis, Kong, Centrifugo
-**Systems & DevOps:** Fedora `bootc`, KDE Plasma / D-Bus, Docker, GitHub Actions, Terraform, Cosign, Trivy, Prometheus, Grafana
+- **Languages:** TypeScript, Python, Rust, SQL / PL/pgSQL, Bash, QML
+- **Web & mobile:** React, Next.js, React Native (Expo), Astro, Vite, Tailwind
+- **Backend & data:** PostgreSQL (PostGIS, RLS), Supabase, FastAPI, Node.js, Redis, Kong, Centrifugo
+- **Systems & DevOps:** Fedora `bootc`, KDE Plasma / D-Bus, Docker, GitHub Actions, Terraform, Cosign, Trivy, Prometheus, Grafana
 
 ## Contact
 
