@@ -13,7 +13,7 @@ I build software where correctness matters: business rules enforced in the datab
 | [**Ek-Ambulance**](https://github.com/nyharena25/Ek-Ambulance) | Ambulance dispatch platform where the database, not the phone, owns mission state: PostgreSQL RPCs, 29 RLS policies, PostGIS wave dispatch, append-only event log, JWT-scoped realtime. | React Native, PostgreSQL 17, PostGIS, Supabase, Kong, Centrifugo |
 | [**Merge Auditor**](https://github.com/nyharena25/merge-auditor) · [live](https://merge-auditor.vercel.app/) | `git merge --dry-run` for architecture. Reads two repos' source, matches client calls to server routes with `file:line` evidence, outputs a verdict, TODO list and commit plan. | TypeScript, Node.js, Express, Octokit |
 | [**CarbonOS**](https://github.com/nyharena25/AI-Carbon-Footprint) | GHG Protocol (Scopes 1–3) carbon accounting on IEA, IPCC AR6, ADEME and DEFRA datasets. REST API with auth, multi-language file import, LangGraph advisor with offline fallback, pytest suite. | Python, FastAPI, SQLAlchemy, LangGraph, Pytest |
-| [**zeroos-shell**](https://github.com/nyharena25/zeroos-shell) · [**zeroos-image**](https://github.com/nyharena25/zeroos-image) | Personal immutable Linux OS (in progress). Signed Fedora `bootc` image with offline, signature-verifying installer; KDE Plasma 6.8 shell with QML plasmoids and Rust D-Bus services, smoke-tested headless in CI. | Rust, QML, C++, Podman, Cosign |
+| **zeroos-shell** · **zeroos-image** | Personal immutable Linux OS (in progress). Signed Fedora `bootc` image with offline, signature-verifying installer; KDE Plasma 6.8 shell with QML plasmoids and Rust D-Bus services, smoke-tested headless in CI. | Rust, QML, C++, Podman, Cosign |
 
 ## How I work
 
